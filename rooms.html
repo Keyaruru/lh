@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Номера | Luxury Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="rooms-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">LuxuryHotel</a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="index.html" class="nav__link">Главная</a></li>
+                        <li><a href="rooms.html" class="nav__link nav__link--active">Номера</a></li>
+                        <li><a href="index.html#contacts" class="nav__link">Контакты</a></li>
+                        <li><a href="profile.html" class="nav__link">Личный кабинет</a></li>
+                    </ul>
+                </nav>
+                <a href="#" class="btn btn--primary">Забронировать</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hero--rooms">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Наши номера</h1>
+                <p class="hero__subtitle">Выберите идеальный вариант для вашего отдыха</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters">
+                <div class="filter-group">
+                    <label class="filter-label">Дата заезда</label>
+                    <input type="date" class="filter-input">
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Дата выезда</label>
+                    <input type="date" class="filter-input">
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Гости</label>
+                    <select class="filter-input">
+                        <option>1 гость</option>
+                        <option>2 гостя</option>
+                        <option>3 гостя</option>
+                        <option>4+ гостей</option>
+                    </select>
+                </div>
+                <button class="btn btn--primary filter-submit">Найти номер</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Grid -->
+    <section class="rooms-section">
+        <div class="container">
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <div class="room-card">
+                    <div class="room-card__image">
+                        <div class="room-slider">
+                            <div class="room-slide room-slide--active" style="background: linear-gradient(45deg, #ff9a9e, #fad0c4);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #a1c4fd, #c2e9fb);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #ffecd2, #fcb69f);"></div>
+                        </div>
+                        <div class="room-slider-controls">
+                            <button class="slider-btn slider-prev">‹</button>
+                            <button class="slider-btn slider-next">›</button>
+                        </div>
+                        <div class="room-slider-dots">
+                            <span class="slider-dot slider-dot--active"></span>
+                            <span class="slider-dot"></span>
+                            <span class="slider-dot"></span>
+                        </div>
+                    </div>
+                    <div class="room-card__content">
+                        <h3 class="room-card__title">Стандарт Люкс</h3>
+                        <div class="room-card__price">8 500 ₽ <span class="price-period">/ ночь</span></div>
+                        <div class="room-card__meta">
+                            <span class="meta-item">🛏️ 1 большая кровать</span>
+                            <span class="meta-item">👥 До 2 гостей</span>
+                            <span class="meta-item">📏 45 м²</span>
+                        </div>
+                        <ul class="room-card__features">
+                            <li class="feature-item">Кондиционер</li>
+                            <li class="feature-item">Бесплатный Wi-Fi</li>
+                            <li class="feature-item">Сейф</li>
+                            <li class="feature-item">Вид на город</li>
+                            <li class="feature-item">Телевизор</li>
+                            <li class="feature-item">Мини-бар</li>
+                        </ul>
+                        <div class="room-card__actions">
+                            <button class="btn btn--primary">Забронировать</button>
+                            <button class="btn btn--secondary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card">
+                    <div class="room-card__image">
+                        <div class="room-slider">
+                            <div class="room-slide room-slide--active" style="background: linear-gradient(45deg, #84fab0, #8fd3f4);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #a1c4fd, #c2e9fb);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #ffecd2, #fcb69f);"></div>
+                        </div>
+                        <div class="room-slider-controls">
+                            <button class="slider-btn slider-prev">‹</button>
+                            <button class="slider-btn slider-next">›</button>
+                        </div>
+                        <div class="room-slider-dots">
+                            <span class="slider-dot slider-dot--active"></span>
+                            <span class="slider-dot"></span>
+                            <span class="slider-dot"></span>
+                        </div>
+                    </div>
+                    <div class="room-card__content">
+                        <h3 class="room-card__title">Делюкс с террасой</h3>
+                        <div class="room-card__price">12 000 ₽ <span class="price-period">/ ночь</span></div>
+                        <div class="room-card__meta">
+                            <span class="meta-item">🛏️ 1 большая кровать</span>
+                            <span class="meta-item">👥 До 2 гостей</span>
+                            <span class="meta-item">📏 60 м²</span>
+                        </div>
+                        <ul class="room-card__features">
+                            <li class="feature-item">Частная терраса</li>
+                            <li class="feature-item">Джакузи</li>
+                            <li class="feature-item">Завтрак включен</li>
+                            <li class="feature-item">Кофемашина</li>
+                            <li class="feature-item">Тапочки и халаты</li>
+                            <li class="feature-item">Премиум косметика</li>
+                        </ul>
+                        <div class="room-card__actions">
+                            <button class="btn btn--primary">Забронировать</button>
+                            <button class="btn btn--secondary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card">
+                    <div class="room-card__image">
+                        <div class="room-slider">
+                            <div class="room-slide room-slide--active" style="background: linear-gradient(45deg, #d4fc79, #96e6a1);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #a1c4fd, #c2e9fb);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #ffecd2, #fcb69f);"></div>
+                        </div>
+                        <div class="room-slider-controls">
+                            <button class="slider-btn slider-prev">‹</button>
+                            <button class="slider-btn slider-next">›</button>
+                        </div>
+                        <div class="room-slider-dots">
+                            <span class="slider-dot slider-dot--active"></span>
+                            <span class="slider-dot"></span>
+                            <span class="slider-dot"></span>
+                        </div>
+                    </div>
+                    <div class="room-card__content">
+                        <h3 class="room-card__title">Президентский люкс</h3>
+                        <div class="room-card__price">25 000 ₽ <span class="price-period">/ ночь</span></div>
+                        <div class="room-card__meta">
+                            <span class="meta-item">🛏️ 2 большие кровати</span>
+                            <span class="meta-item">👥 До 4 гостей</span>
+                            <span class="meta-item">📏 120 м²</span>
+                        </div>
+                        <ul class="room-card__features">
+                            <li class="feature-item">Отдельная гостиная</li>
+                            <li class="feature-item">Панорамный вид</li>
+                            <li class="feature-item">Персональный дворецкий</li>
+                            <li class="feature-item">Гидромассажная ванна</li>
+                            <li class="feature-item">Барная стойка</li>
+                            <li class="feature-item">Консьерж-сервис</li>
+                        </ul>
+                        <div class="room-card__actions">
+                            <button class="btn btn--primary">Забронировать</button>
+                            <button class="btn btn--secondary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card">
+                    <div class="room-card__image">
+                        <div class="room-slider">
+                            <div class="room-slide room-slide--active" style="background: linear-gradient(45deg, #a6c0fe, #f68084);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #a1c4fd, #c2e9fb);"></div>
+                            <div class="room-slide" style="background: linear-gradient(45deg, #ffecd2, #fcb69f);"></div>
+                        </div>
+                        <div class="room-slider-controls">
+                            <button class="slider-btn slider-prev">‹</button>
+                            <button class="slider-btn slider-next">›</button>
+                        </div>
+                        <div class="room-slider-dots">
+                            <span class="slider-dot slider-dot--active"></span>
+                            <span class="slider-dot"></span>
+                            <span class="slider-dot"></span>
+                        </div>
+                    </div>
+                    <div class="room-card__content">
+                        <h3 class="room-card__title">Семейный люкс</h3>
+                        <div class="room-card__price">15 000 ₽ <span class="price-period">/ ночь</span></div>
+                        <div class="room-card__meta">
+                            <span class="meta-item">🛏️ 2 раздельные комнаты</span>
+                            <span class="meta-item">👥 До 4 гостей</span>
+                            <span class="meta-item">📏 80 м²</span>
+                        </div>
+                        <ul class="room-card__features">
+                            <li class="feature-item">2 отдельные комнаты</li>
+                            <li class="feature-item">Детские кроватки</li>
+                            <li class="feature-item">Игровая зона</li>
+                            <li class="feature-item">Микроволновка</li>
+                            <li class="feature-item">Холодильник</li>
+                            <li class="feature-item">Детское меню</li>
+                        </ul>
+                        <div class="room-card__actions">
+                            <button class="btn btn--primary">Забронировать</button>
+                            <button class="btn btn--secondary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta">
+                <h2 class="cta__title">Не нашли подходящий вариант?</h2>
+                <p class="cta__text">Свяжитесь с нами, и мы подберём номер специально для вас</p>
+                <div class="cta__actions">
+                    <a href="tel:+74951234567" class="btn btn--primary">Позвонить нам</a>
+                    <a href="#contacts" class="btn btn--outline">Написать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LuxuryHotel</h3>
+                    <p>Премиальный отель в центре Москвы. Комфорт, сервис и внимание к деталям.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="rooms.html">Номера</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="profile.html">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li>г. Москва, ул. Тверская, д. 10</li>
+                        <li>+7 (495) 123-45-67</li>
+                        <li>info@luxuryhotel.ru</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Соцсети</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Telegram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxuryHotel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/rooms.js"></script>
+</body>
+</html>

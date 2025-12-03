@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | Luxury Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="profile-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">LuxuryHotel</a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="index.html" class="nav__link">Главная</a></li>
+                        <li><a href="rooms.html" class="nav__link">Номера</a></li>
+                        <li><a href="index.html#contacts" class="nav__link">Контакты</a></li>
+                        <li><a href="profile.html" class="nav__link nav__link--active">Личный кабинет</a></li>
+                    </ul>
+                </nav>
+                <a href="#" class="btn btn--primary">Забронировать</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hero--profile">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Личный кабинет</h1>
+                <p class="hero__subtitle">Управляйте своими бронированиями и персональными данными</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-section">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Sidebar -->
+                <aside class="profile-sidebar">
+                    <div class="user-info">
+                        <div class="user-avatar">
+                            <div class="avatar-placeholder">ИИ</div>
+                        </div>
+                        <div class="user-details">
+                            <h3 class="user-name">Иван Иванов</h3>
+                            <p class="user-email">ivan@example.com</p>
+                        </div>
+                    </div>
+                    
+                    <nav class="profile-nav">
+                        <button class="profile-nav__item profile-nav__item--active" data-tab="profile">
+                            <span class="nav-icon">👤</span>
+                            <span>Профиль</span>
+                        </button>
+                        <button class="profile-nav__item" data-tab="bookings">
+                            <span class="nav-icon">📅</span>
+                            <span>Мои бронирования</span>
+                        </button>
+                        <button class="profile-nav__item" data-tab="settings">
+                            <span class="nav-icon">⚙️</span>
+                            <span>Настройки</span>
+                        </button>
+                        <button class="profile-nav__item" data-tab="logout">
+                            <span class="nav-icon">🚪</span>
+                            <span>Выйти</span>
+                        </button>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="profile-content">
+                    <!-- Profile Tab -->
+                    <div class="tab-content tab-content--active" id="profile-tab">
+                        <div class="tab-header">
+                            <h2>Личные данные</h2>
+                            <button class="btn btn--secondary edit-btn">Редактировать</button>
+                        </div>
+                        
+                        <form class="profile-form" id="profile-form">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label">Фамилия</label>
+                                    <input type="text" class="form-input" value="Иванов" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Имя</label>
+                                    <input type="text" class="form-input" value="Иван" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Отчество</label>
+                                    <input type="text" class="form-input" value="Иванович" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Дата рождения</label>
+                                    <input type="date" class="form-input" value="1990-01-15" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Телефон</label>
+                                    <input type="tel" class="form-input" value="+7 (912) 345-67-89" readonly>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" value="ivan@example.com" readonly>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn--primary save-btn" disabled>Сохранить изменения</button>
+                                <button type="button" class="btn btn--secondary cancel-btn" disabled>Отмена</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Bookings Tab -->
+                    <div class="tab-content" id="bookings-tab">
+                        <div class="tab-header">
+                            <h2>История бронирований</h2>
+                        </div>
+                        
+                        <div class="bookings-list">
+                            <!-- Booking 1 -->
+                            <div class="booking-card">
+                                <div class="booking-header">
+                                    <h3 class="booking-title">Стандарт Люкс</h3>
+                                    <span class="booking-status booking-status--confirmed">Подтверждено</span>
+                                </div>
+                                <div class="booking-details">
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Даты:</span>
+                                        <span class="detail-value">15.10.2024 - 20.10.2024</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Гости:</span>
+                                        <span class="detail-value">2 взрослых</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Номер:</span>
+                                        <span class="detail-value">№ 305</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Сумма:</span>
+                                        <span class="detail-value">42 500 ₽</span>
+                                    </div>
+                                </div>
+                                <div class="booking-actions">
+                                    <button class="btn btn--primary">Повторить бронирование</button>
+                                    <button class="btn btn--secondary">Оставить отзыв</button>
+                                </div>
+                            </div>
+
+                            <!-- Booking 2 -->
+                            <div class="booking-card">
+                                <div class="booking-header">
+                                    <h3 class="booking-title">Делюкс с террасой</h3>
+                                    <span class="booking-status booking-status--completed">Завершено</span>
+                                </div>
+                                <div class="booking-details">
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Даты:</span>
+                                        <span class="detail-value">01.08.2024 - 05.08.2024</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Гости:</span>
+                                        <span class="detail-value">2 взрослых</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Номер:</span>
+                                        <span class="detail-value">№ 412</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Сумма:</span>
+                                        <span class="detail-value">60 000 ₽</span>
+                                    </div>
+                                </div>
+                                <div class="booking-actions">
+                                    <button class="btn btn--primary">Повторить бронирование</button>
+                                    <button class="btn btn--secondary">Оставить отзыв</button>
+                                </div>
+                            </div>
+
+                            <!-- Booking 3 -->
+                            <div class="booking-card">
+                                <div class="booking-header">
+                                    <h3 class="booking-title">Президентский люкс</h3>
+                                    <span class="booking-status booking-status--cancelled">Отменено</span>
+                                </div>
+                                <div class="booking-details">
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Даты:</span>
+                                        <span class="detail-value">20.12.2024 - 25.12.2024</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Гости:</span>
+                                        <span class="detail-value">4 взрослых</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Номер:</span>
+                                        <span class="detail-value">№ 701</span>
+                                    </div>
+                                    <div class="booking-detail">
+                                        <span class="detail-label">Сумма:</span>
+                                        <span class="detail-value">125 000 ₽</span>
+                                    </div>
+                                </div>
+                                <div class="booking-actions">
+                                    <button class="btn btn--primary">Повторить бронирование</button>
+                                    <button class="btn btn--secondary" disabled>Отзыв недоступен</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Tab -->
+                    <div class="tab-content" id="settings-tab">
+                        <div class="tab-header">
+                            <h2>Настройки аккаунта</h2>
+                        </div>
+                        
+                        <div class="settings-list">
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h3>Уведомления по email</h3>
+                                    <p>Получать уведомления о специальных предложениях и акциях</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h3>SMS-уведомления</h3>
+                                    <p>Получать SMS о статусе бронирования</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <h3>Рассылка новостей</h3>
+                                    <p>Получать информацию о новых услугах отеля</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Logout Tab -->
+                    <div class="tab-content" id="logout-tab">
+                        <div class="logout-content">
+                            <div class="logout-icon">👋</div>
+                            <h2>Выход из системы</h2>
+                            <p>Вы уверены, что хотите выйти из своего аккаунта?</p>
+                            <div class="logout-actions">
+                                <button class="btn btn--primary">Выйти</button>
+                                <button class="btn btn--secondary">Отмена</button>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LuxuryHotel</h3>
+                    <p>Премиальный отель в центре Москвы. Комфорт, сервис и внимание к деталям.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="rooms.html">Номера</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="profile.html">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li>г. Москва, ул. Тверская, д. 10</li>
+                        <li>+7 (495) 123-45-67</li>
+                        <li>info@luxuryhotel.ru</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Соцсети</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Telegram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxuryHotel. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>
